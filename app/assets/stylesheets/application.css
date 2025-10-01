@@ -1,0 +1,47 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+h1
+{
+color: black;
+height: 30px;
+text-align: center;
+}
+p
+{
+height:15px;
+text-align: center;
+}
+
+.tabla {
+  border-collapse: collapse;
+  width: 60%;
+  margin-top: 20px;
+  background-color: #f0f8ff; /* azul claro */
+  font-family: Arial, sans-serif;
+}
+
+.tabla th {
+  background-color: #004080; /* azul oscuro */
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+.tabla td {
+  background-color: #e6f2ff; /* celeste suave */
+  color: #000;
+  padding: 10px;
+  border: 1px solid #004080;
+}
+
+.tabla tr:hover td {
+  background-color: #d0e4f5; /* efecto hover */
+}
